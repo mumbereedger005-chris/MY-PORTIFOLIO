@@ -1,0 +1,305 @@
+/* =============================================
+   PORTFOLIO SUBMISSION PAGE - External CSS
+   ============================================= */
+
+/* --- Base Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: navy;
+  color: white;
+  min-height: 100vh;
+}
+
+/* --- Header --- */
+.site-header {
+  background-color: black;
+  border-bottom: 2px solid skyblue;
+  padding: 2.5rem 1rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  font-size: clamp(1.4rem, 4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: white;
+}
+
+.site-header h1 span {
+  color: skyblue;
+}
+
+/* --- Main Content Card --- */
+.main-card {
+  background-color: darkslategray;
+  border: 1px solid gray;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-top: 2rem;
+  box-shadow: 0 8px 32px black;
+}
+
+/* --- Photo Panel --- */
+.photo-panel {
+  background-color: midnightblue;
+  border-right: 1px solid gray;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  gap: 1.2rem;
+}
+
+#profile-photo {
+  width: 100%;
+  max-width: 260px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 3px solid skyblue;
+  box-shadow: 0 0 24px skyblue;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+}
+
+#profile-photo:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 36px cyan;
+}
+
+/* --- Photo Switcher Buttons --- */
+.photo-btn-group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.photo-btn {
+  background-color: transparent;
+  border: 1.5px solid skyblue;
+  color: skyblue;
+  font-family: Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.photo-btn:hover,
+.photo-btn.active {
+  background-color: skyblue;
+  color: black;
+}
+
+/* --- Photo Indicator Dots --- */
+.photo-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: gray;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: skyblue;
+}
+
+/* --- Details Panel --- */
+.details-panel {
+  padding: 2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.details-panel h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: skyblue;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid gray;
+  padding-bottom: 0.6rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.detail-item .label {
+  color: skyblue;
+  font-weight: 600;
+  min-width: 110px;
+  flex-shrink: 0;
+}
+
+.detail-item .value {
+  color: white;
+}
+
+/* --- Links Section --- */
+.links-section {
+  margin-top: 2rem;
+}
+
+.links-card {
+  background-color: darkslategray;
+  border: 1px solid gray;
+  border-radius: 14px;
+  padding: 1.5rem 1.8rem;
+  height: 100%;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.links-card:hover {
+  border-color: skyblue;
+  box-shadow: 0 4px 20px slategray;
+}
+
+.links-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: skyblue;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+}
+
+/* --- Link Badges --- */
+.link-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 50px;
+  flex-shrink: 0;
+}
+
+.badge-git {
+  background-color: darkorange;
+  color: white;
+  border: 1px solid orange;
+}
+
+.badge-netlify {
+  background-color: teal;
+  color: white;
+  border: 1px solid lightseagreen;
+}
+
+.badge-org {
+  background-color: slateblue;
+  color: white;
+  border: 1px solid mediumpurple;
+}
+
+/* --- Links --- */
+.links-card a {
+  color: lightblue;
+  text-decoration: none;
+  font-size: 0.85rem;
+  word-break: break-all;
+  transition: color 0.2s;
+}
+
+.links-card a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* --- GitHub Username Row --- */
+.github-row {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid gray;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.github-row .gh-label {
+  color: lightgray;
+  font-weight: 600;
+}
+
+.github-row a {
+  color: skyblue;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.github-row a:hover {
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+.site-footer {
+  background-color: black;
+  border-top: 1px solid gray;
+  color: lightgray;
+  font-size: 0.82rem;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.site-footer span {
+  color: skyblue;
+  font-weight: 600;
+}
+
+/* --- Responsive Tweaks --- */
+@media (max-width: 767px) {
+  .photo-panel {
+    border-right: none;
+    border-bottom: 1px solid gray;
+    padding: 1.5rem 1rem;
+  }
+
+  .details-panel {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .detail-item .label {
+    min-width: 90px;
+  }
+}
+
+/* --- Fade Transition for Photo Swap --- */
+.photo-fade {
+  animation: fadeSwap 0.4s ease;
+}
+
+@keyframes fadeSwap {
+  0%   { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}
